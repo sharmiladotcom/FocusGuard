@@ -269,3 +269,25 @@ Computer Vision and Intelligent Productivity Systems.
 
 This project uses pretrained models and open-source libraries
 from MediaPipe, TensorFlow Lite, OpenCV and the Python ecosystem.
+
+## Application Screenshots
+
+### Productivity Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Real-Time AI Monitoring
+
+![Live Monitoring](screenshots/monitoring.png)
+
+### Session History
+
+![Session History](screenshots/session_history.png)
+
+### Productivity Analytics
+
+![Analytics](screenshots/analytics.png)
+
+### Personalized Recommendations
+
+![Recommendations](screenshots/recommendations.png)
